@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải Trợ lý Phòng Quản lý Thương mại</title>
+<meta name="description" content="Trợ lý AI cài trên máy tính cho cán bộ Phòng Quản lý Thương mại.">
+<link rel="icon" href="logo-tltm-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --navy:#9a3412; --xanh:#c2410c; --vang:#f59e0b; --nhat:#fff4ec; --vien:#f1d9ca; --chu:#1c2430; --phu:#5a6678; --nen:#f6f8fc; --the:#fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --navy:#bcd0ff; --xanh:#7aa2ff; --nhat:#16213a; --vien:#2a3550; --chu:#e6ebf5; --phu:#9aa6bb; --nen:#0d1322; --the:#141c2e; } }
+:root[data-theme="dark"] { --navy:#bcd0ff; --xanh:#7aa2ff; --nhat:#16213a; --vien:#2a3550; --chu:#e6ebf5; --phu:#9aa6bb; --nen:#0d1322; --the:#141c2e; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 16px/1.65 'Be Vietnam Pro', Arial, sans-serif; color: var(--chu); background: var(--nen); }
+a { color: var(--xanh); }
+.dau { background: linear-gradient(90deg,#c2410c,#9a3412); color: #fff; }
+.dau .trong { max-width: 960px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; gap: 12px; }
+.dau img { width: 46px; height: 46px; }
+.dau b { display: block; font-size: 14px; letter-spacing: .3px; }
+.dau small { font-size: 11px; opacity: .8; }
+.dau .vach { height: 4px; background: var(--vang); }
+main { max-width: 960px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { font: 800 34px/1.2 'Be Vietnam Pro'; color: var(--navy); margin: 6px 0 12px; }
+h2 { font: 700 21px/1.3 'Be Vietnam Pro'; color: var(--navy); margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--vang); }
+.mo-ta { max-width: 720px; margin: 0 0 8px; }
+.nut-tai { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
+.nut-tai a { display: inline-flex; flex-direction: column; justify-content: center; min-width: 240px; padding: 14px 22px; border-radius: 10px; background: var(--navy); color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; border: 2px solid var(--navy); }
+:root[data-theme="dark"] .nut-tai a { color: #0d1322; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .nut-tai a { color: #0d1322; } }
+.nut-tai a.phu { background: var(--the); color: var(--navy); }
+.nut-tai a small { font-weight: 400; font-size: 13px; opacity: .85; }
+.nut-tai a:hover { filter: brightness(1.1); }
+.ghi { color: var(--phu); font-size: 14px; }
+.luoi { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 12px; }
+.the { background: var(--the); border: 1px solid var(--vien); border-radius: 10px; padding: 16px 18px; }
+.the h3 { margin: 0 0 6px; font-size: 17px; color: var(--navy); }
+.the p { margin: 0; }
+ol { padding-left: 22px; } ol li { margin-bottom: 6px; }
+code { font: 500 14px Consolas, monospace; background: var(--nhat); padding: 1px 5px; border-radius: 4px; }
+.hop { background: var(--nhat); border-left: 4px solid var(--xanh); border-radius: 8px; padding: 12px 16px; margin: 14px 0; }
+.hop.canh { border-left-color: var(--vang); }
+.phien { display: inline-block; background: var(--vang); color: #9a3412; font-weight: 700; font-size: 13px; border-radius: 20px; padding: 2px 12px; }
+footer { border-top: 1px solid var(--vien); color: var(--phu); font-size: 14px; }
+footer .trong { max-width: 960px; margin: 0 auto; padding: 18px 16px; }
+@media (max-width: 600px) { h1 { font-size: 27px; } .nut-tai a { min-width: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<header class="dau">
+  <div class="trong"><img src="logo-tltm-trang.png" alt="Trợ lý Phòng Quản lý Thương mại"><div><b>TRỢ LÝ PHÒNG QUẢN LÝ THƯƠNG MẠI</b><small>Trợ lý AI cho công tác quản lý nhà nước về thương mại</small></div></div>
+  <div class="vach"></div>
+</header>
+<main>
+  <span class="phien" id="phien">Phiên bản mới nhất</span>
+  <h1>Tải Trợ lý Phòng Quản lý Thương mại</h1>
+  <p class="mo-ta">Trợ lý Phòng Quản lý Thương mại là trợ lý AI cài trên máy tính, dành cho cán bộ Phòng Quản lý Thương mại: thẩm định hồ sơ cấp phép, kê khai giá, theo dõi thị trường và giá cả, bảo vệ người tiêu dùng, bán hàng đa cấp, kiểm tra, đơn thư, văn bản và báo cáo.</p>
+  <p class="mo-ta">Phần mềm chưa kèm AI. Sau khi cài, anh chị tự kết nối tài khoản AI của mình (ChatGPT, Claude, Gemini, OpenRouter...).</p>
+  <div class="nut-tai">
+    <a href="Tro-ly-Thuong-mai-Setup.exe" download>Tải cho Windows 10/11<small>Bộ cài .exe, khoảng 2 MB</small></a>
+    <a class="phu" href="Tro-ly-Thuong-mai-macOS.zip" download>Tải cho macOS 11 trở lên<small>Bản thử nghiệm, tệp .zip</small></a>
+    <a class="phu" href="Cam-nang-su-dung-Tro-ly-Thuong-mai.pdf">Cẩm nang sử dụng<small>Tệp PDF</small></a>
+  </div>
+  <p class="ghi">Chỉ cài được trên máy tính, không cài trên điện thoại. Máy cần có mạng trong lúc cài.</p>
+
+  <h2>Cài trên Windows</h2>
+  <ol>
+    <li>Bấm đúp vào tệp <b>Tro-ly-Thuong-mai-Setup.exe</b> vừa tải.</li>
+    <li>Nếu Windows báo <i>Windows protected your PC</i>, bấm <b>More info</b> rồi <b>Run anyway</b>. Cảnh báo này xuất hiện vì bộ cài chưa được ký số.</li>
+    <li>Một cửa sổ đen hiện tiến trình cài trong vài phút. Bộ cài tự cài phần máy còn thiếu (Python, Node.js, thư viện).</li>
+    <li>Cài xong, phần mềm tự mở. Lần sau mở bằng biểu tượng <b>Trợ lý Phòng Quản lý Thương mại</b> trên Desktop (hoặc bấm Start, gõ “Trợ lý”).</li>
+  </ol>
+
+  <h2>Cài trên macOS (thử nghiệm)</h2>
+  <ol>
+    <li>Giải nén tệp <b>Tro-ly-Thuong-mai-macOS.zip</b>.</li>
+    <li>Mở Terminal tại thư mục vừa giải nén, chạy <code>bash installer/cai-dat-mac.sh</code>.</li>
+    <li>Lần sau mở phần mềm bằng tệp <b>Tro ly Phong Quan ly Thuong mai.command</b> trên Desktop.</li>
+  </ol>
+
+  <h2>Phần mềm làm được gì</h2>
+  <div class="luoi">
+    <div class="the"><h3>Thẩm định hồ sơ</h3><p>Phiếu thẩm định xăng dầu, khí, rượu, thuốc lá có căn cứ, bằng chứng; văn bản yêu cầu bổ sung.</p></div>
+    <div class="the"><h3>Thị trường, giá cả</h3><p>Báo cáo thị trường, so sánh giá mặt hàng thiết yếu, kế hoạch bình ổn dịp Tết.</p></div>
+    <div class="the"><h3>Người tiêu dùng, đa cấp</h3><p>Khiếu nại, hợp đồng theo mẫu, hội nghị bán hàng đa cấp, báo cáo Bộ.</p></div>
+    <div class="the"><h3>Kiểm tra, đơn thư, văn bản</h3><p>Kế hoạch kiểm tra, phiếu xử lý đơn, công văn đúng thể thức, slide giao ban.</p></div>
+  </div>
+
+  <div class="hop canh"><b>An toàn dữ liệu.</b> Dữ liệu, khóa API của anh chị lưu trên chính máy tính đã cài. Không đưa tài liệu mật, hồ sơ có thông tin cá nhân lên dịch vụ AI bên ngoài khi quy định của cơ quan chưa cho phép.</div>
+
+  <h2 id="ghi-chu-tieu-de">Có gì mới</h2>
+  <p id="ghi-chu" class="ghi">Xem ở cẩm nang sử dụng.</p>
+
+  <h2>Hỗ trợ</h2>
+  <p>TS. Hoàng Anh Tuấn<br>Email: <a href="mailto:hatuan@uneti.edu.vn">hatuan@uneti.edu.vn</a></p>
+  <p class="ghi">Khi báo lỗi, xin ghi rõ phiên bản phần mềm, hệ điều hành và gửi kèm ảnh chụp màn hình. Không gửi mật khẩu, khóa API qua email.</p>
+</main>
+<footer><div class="trong">Trợ lý Phòng Quản lý Thương mại · Phần mềm chạy trên máy tính của cán bộ, dữ liệu không rời khỏi máy</div></footer>
+<script>
+fetch('phien-ban.json', { cache: 'no-store' }).then(r => r.json()).then(j => {
+  document.getElementById('phien').textContent = 'Phiên bản ' + j.phien_ban + (j.ngay ? ' · ' + j.ngay : '');
+  const g = (j.ghi_chu || '').split('\n').filter(Boolean)[0] || '';
+  if (g) document.getElementById('ghi-chu').textContent = g.replace(/^[\d.]+:\s*/, 'Bản ' + j.phien_ban + ': ');
+}).catch(() => {});
+const t = location.hash.match(/giao_dien=(light|dark)/); if (t) document.documentElement.dataset.theme = t[1];
+if (/so=1/.test(location.hash)) document.querySelectorAll('.nut-tai a').forEach((a, i) => {  // đánh số cho ảnh trong cẩm nang
+  a.style.position = 'relative';
+  a.insertAdjacentHTML('beforeend', `<span style="position:absolute;right:-9px;top:-11px;width:24px;height:24px;border-radius:50%;background:#fcd34d;color:#9a3412;border:1.5px solid #9a3412;font:700 13px/21px 'Be Vietnam Pro';text-align:center">${i + 1}</span>`);
+});
+</script>
+</body>
+</html>
